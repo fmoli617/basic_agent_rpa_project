@@ -4,7 +4,7 @@
 
 Testes ficam em `tests/`, espelhando a estrutura de `src/`:
 
-```
+```txt
 tests/
 ├── test_actions/
 └── test_utils/
