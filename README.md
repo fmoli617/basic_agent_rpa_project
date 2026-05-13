@@ -1,6 +1,7 @@
 # Basic Agent RPA Project
 
-Projeto para consolidar aprendizados sobre bots RPA (Robotic Process Automation) usando BotCity framework, Python 3.14, com integração a filas baseadas em SQL e suporte a ambientes Linux e Windows.
+Projeto para consolidar aprendizados sobre bots RPA (Robotic Process Automation) usando BotCity framework, Python 3.14,
+com integração a filas baseadas em SQL e suporte a ambientes Linux e Windows.
 
 ## Visão Geral
 
@@ -27,20 +28,20 @@ src/
 ### Fluxo RPA Típico
 
 1. **Fila SQL**: Bots consomem tarefas de uma fila baseada em SQL.
-2. **Execução**: BotCity executa automações web/desktop.
-3. **Métricas**: Logs e métricas coletadas para acompanhamento.
-4. **Integração**: Suporte a Linux/Windows via configurações.
+1. **Execução**: BotCity executa automações web/desktop.
+1. **Métricas**: Logs e métricas coletadas para acompanhamento.
+1. **Integração**: Suporte a Linux/Windows via configurações.
 
 ## Instalação
 
 1. Clone o repositório.
-2. Instale dependências:
+1. Instale dependências:
 
 ```bash
 pip install -e .
 ```
 
-3. Configure variáveis de ambiente em `.env`:
+1. Configure variáveis de ambiente em `.env`:
 
 ```dotenv
 DATABASE_URL=postgresql://user:password@localhost:5432/rpa_db
