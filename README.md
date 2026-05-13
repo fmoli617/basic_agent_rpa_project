@@ -15,7 +15,7 @@ Este projeto demonstra uma estrutura padronizada para desenvolvimento de bots RP
 
 ### Estrutura de Diretórios
 
-```
+```txt
 src/
 ├── bots/          # Implementações de bots BotCity
 ├── queue/         # Modelos e gerenciamento de filas SQL
@@ -42,7 +42,7 @@ pip install -e .
 
 3. Configure variáveis de ambiente em `.env`:
 
-```
+```dotenv
 DATABASE_URL=postgresql://user:password@localhost:5432/rpa_db
 BOTCITY_HEADLESS=false
 LOG_LEVEL=INFO
